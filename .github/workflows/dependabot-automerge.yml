@@ -13,7 +13,7 @@ jobs:
     permissions: write-all
 
     # Until v6 is released
-    uses: spring-io/spring-github-workflows/.github/workflows/spring-merge-dependabot-pr.yml@879a8f0a694c4c789c696fc2eb2b663069b575f0
+    uses: spring-io/spring-github-workflows/.github/workflows/spring-merge-dependabot-pr.yml@2c0eb9221bb360b8db502343ac33786b8606837b
     with:
       autoMerge: true
       mergeArguments: --auto --squash
