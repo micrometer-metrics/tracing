@@ -29,6 +29,10 @@ jobs:
         with:
           java-version: 21
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
+          maven-central-mirror-url: ${{ vars.COMMERCIAL_MAVEN_CENTRAL_MIRROR_URL }}
+          gradle-plugin-portal-mirror-url: ${{ vars.COMMERCIAL_GRADLE_PLUGIN_PORTAL_MIRROR_URL }}
+          mirror-username: ${{ secrets.COMMERCIAL_ARTIFACTORY_USERNAME }}
+          mirror-password: ${{ secrets.COMMERCIAL_ARTIFACTORY_PASSWORD }}
       - name: Build
         shell: bash
         run: ./gradlew build -PtoolchainVersion=21
@@ -52,6 +56,10 @@ jobs:
             11
             25
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
+          maven-central-mirror-url: ${{ vars.COMMERCIAL_MAVEN_CENTRAL_MIRROR_URL }}
+          gradle-plugin-portal-mirror-url: ${{ vars.COMMERCIAL_GRADLE_PLUGIN_PORTAL_MIRROR_URL }}
+          mirror-username: ${{ secrets.COMMERCIAL_ARTIFACTORY_USERNAME }}
+          mirror-password: ${{ secrets.COMMERCIAL_ARTIFACTORY_PASSWORD }}
       - name: Build
         shell: bash
         run: ./gradlew build -PtoolchainVersion=11
@@ -73,6 +81,10 @@ jobs:
         with:
           java-version: 17
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
+          maven-central-mirror-url: ${{ vars.COMMERCIAL_MAVEN_CENTRAL_MIRROR_URL }}
+          gradle-plugin-portal-mirror-url: ${{ vars.COMMERCIAL_GRADLE_PLUGIN_PORTAL_MIRROR_URL }}
+          mirror-username: ${{ secrets.COMMERCIAL_ARTIFACTORY_USERNAME }}
+          mirror-password: ${{ secrets.COMMERCIAL_ARTIFACTORY_PASSWORD }}
       - name: Build
         shell: bash
         run: ./gradlew build -PtoolchainVersion=17
@@ -94,6 +106,10 @@ jobs:
         with:
           java-version: 25
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
+          maven-central-mirror-url: ${{ vars.COMMERCIAL_MAVEN_CENTRAL_MIRROR_URL }}
+          gradle-plugin-portal-mirror-url: ${{ vars.COMMERCIAL_GRADLE_PLUGIN_PORTAL_MIRROR_URL }}
+          mirror-username: ${{ secrets.COMMERCIAL_ARTIFACTORY_USERNAME }}
+          mirror-password: ${{ secrets.COMMERCIAL_ARTIFACTORY_PASSWORD }}
       - name: Build
         shell: bash
         run: ./gradlew build -PtoolchainVersion=25
@@ -115,6 +131,10 @@ jobs:
         with:
           java-version: 26
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
+          maven-central-mirror-url: ${{ vars.COMMERCIAL_MAVEN_CENTRAL_MIRROR_URL }}
+          gradle-plugin-portal-mirror-url: ${{ vars.COMMERCIAL_GRADLE_PLUGIN_PORTAL_MIRROR_URL }}
+          mirror-username: ${{ secrets.COMMERCIAL_ARTIFACTORY_USERNAME }}
+          mirror-password: ${{ secrets.COMMERCIAL_ARTIFACTORY_PASSWORD }}
       - name: Build
         shell: bash
         run: ./gradlew build -PtoolchainVersion=26
@@ -136,6 +156,10 @@ jobs:
         with:
           java-version: 27
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
+          maven-central-mirror-url: ${{ vars.COMMERCIAL_MAVEN_CENTRAL_MIRROR_URL }}
+          gradle-plugin-portal-mirror-url: ${{ vars.COMMERCIAL_GRADLE_PLUGIN_PORTAL_MIRROR_URL }}
+          mirror-username: ${{ secrets.COMMERCIAL_ARTIFACTORY_USERNAME }}
+          mirror-password: ${{ secrets.COMMERCIAL_ARTIFACTORY_PASSWORD }}
       - name: Build
         shell: bash
         run: ./gradlew build -PtoolchainVersion=27
@@ -157,6 +181,10 @@ jobs:
         with:
           java-version: 25
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
+          maven-central-mirror-url: ${{ vars.COMMERCIAL_MAVEN_CENTRAL_MIRROR_URL }}
+          gradle-plugin-portal-mirror-url: ${{ vars.COMMERCIAL_GRADLE_PLUGIN_PORTAL_MIRROR_URL }}
+          mirror-username: ${{ secrets.COMMERCIAL_ARTIFACTORY_USERNAME }}
+          mirror-password: ${{ secrets.COMMERCIAL_ARTIFACTORY_PASSWORD }}
       - name: Docker Test
         shell: bash
         run: ./gradlew dockerTest
@@ -179,6 +207,10 @@ jobs:
         with:
           java-version: 25
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
+          maven-central-mirror-url: ${{ vars.COMMERCIAL_MAVEN_CENTRAL_MIRROR_URL }}
+          gradle-plugin-portal-mirror-url: ${{ vars.COMMERCIAL_GRADLE_PLUGIN_PORTAL_MIRROR_URL }}
+          mirror-username: ${{ secrets.COMMERCIAL_ARTIFACTORY_USERNAME }}
+          mirror-password: ${{ secrets.COMMERCIAL_ARTIFACTORY_PASSWORD }}
       - name: Setup Deploy Parameters
         shell: bash
         run: |
