@@ -5,10 +5,16 @@ updates:
     target-branch: "main"
     schedule:
       interval: "daily"
+    cooldown:
+      exclude:
+        - "*"
   - package-ecosystem: gradle
     directory: "/"
     schedule:
       interval: daily
+    cooldown:
+      exclude:
+        - "*"
     target-branch: "1.6.x"
     milestone: 105
     ignore:
@@ -28,6 +34,9 @@ updates:
     directory: "/"
     schedule:
       interval: daily
+    cooldown:
+      exclude:
+        - "*"
     target-branch: "1.7.x"
     milestone: 126
     ignore:
@@ -47,6 +56,9 @@ updates:
     directory: "/"
     schedule:
       interval: daily
+    cooldown:
+      exclude:
+        - "*"
     target-branch: "1.8.x"
     milestone: 150
     ignore:
@@ -60,6 +72,9 @@ updates:
     directory: "/"
     schedule:
       interval: daily
+    cooldown:
+      exclude:
+        - "*"
     target-branch: "main"
     milestone: 160
     ignore:
