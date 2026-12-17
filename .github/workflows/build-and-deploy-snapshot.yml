@@ -9,7 +9,6 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 env:
-  GRADLE_OPTS: '-Dorg.gradle.jvmargs="-Xmx4g"'
   ORG_GRADLE_PROJECT_INTERNAL_SNAPSHOT: ${{ startsWith(github.ref_name, 'release/') && 'true' || 'false' }}
   ORG_GRADLE_PROJECT_COMMERCIAL_ARTIFACTORY_URL: ${{ startsWith(github.ref_name, 'release/') && secrets.COMMERCIAL_ARTIFACTORY_URL || '' }}
   ORG_GRADLE_PROJECT_COMMERCIAL_ARTIFACTORY_USERNAME: ${{ startsWith(github.ref_name, 'release/') && secrets.COMMERCIAL_ARTIFACTORY_USERNAME || '' }}
